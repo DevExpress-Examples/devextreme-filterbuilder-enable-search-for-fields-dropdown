@@ -1,6 +1,6 @@
 import { useCallback, useState } from 'react';
 import './App.css';
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 import FilterBuilder, { type FilterBuilderTypes } from 'devextreme-react/filter-builder';
 import dxTreeView, { type Properties as dxTreeViewProperties, type InitializedEvent as dxTreeViewInitializedEvent } from 'devextreme/ui/tree_view';
 
