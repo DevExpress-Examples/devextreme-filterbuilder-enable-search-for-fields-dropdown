@@ -1,5 +1,5 @@
 import { Injectable } from '@angular/core';
-import { DxFilterBuilderTypes } from "devextreme-angular/ui/filter-builder"
+import type { DxFilterBuilderTypes } from 'devextreme-angular/ui/filter-builder';
 
 export type Condition = any[];
 export type Fields = typeof fields;
