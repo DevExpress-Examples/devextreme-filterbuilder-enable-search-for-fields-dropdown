@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref } from 'vue';
 
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 import DxFilterBuilder from 'devextreme-vue/filter-builder';
 import TreeView from 'devextreme/ui/tree_view';
 import type { Properties, InitializedEvent } from 'devextreme/ui/tree_view';
